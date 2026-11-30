@@ -5,6 +5,22 @@ sources they are made from.
 
 The texts to fill in the developer dashboard are in [listing.md](listing.md).
 
+## Extension ID
+
+Keep Tabs is `gkgggcojfcdmkbmljeopmeodiacapnfl` on the Chrome Web Store. A session
+file only hands its data to the extension whose ID it contains, so every build
+of Keep Tabs must have this ID: the `key` field of `src/manifest.json` is the
+public key of the store item, from which the browser computes the ID.
+`tests/manifest.test.js` checks that they match.
+
+The key is public: it is shown in the developer dashboard (Package, View public
+key) and is in every installed copy of Keep Tabs. The private key that signs
+the published extension stays with the Chrome Web Store.
+
+Packages uploaded to the existing store item may keep the `key`. If the
+dashboard ever refuses one because of it, remove the field from the uploaded
+copy only.
+
 ## Icon
 
 A folder with a tab behind it and an arrow down: the tabs of the window are

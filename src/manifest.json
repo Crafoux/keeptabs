@@ -5,6 +5,7 @@
 	"version": "0.1.0",
 	"default_locale": "en",
 	"minimum_chrome_version": "93",
+	"key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA7whqWzJp4e7b2ppqISDkEfEXB8Po97PN0XBxGMFYdvpUY9oW+WW0aZ2fhklZ1bYInoEJVNb/wOZWYTqWcljoms/mq6ahxV5K63qP5L5Zr0jucBrH+TSvu02jcEEJBIkXXr/+RNIHeBTL77Uvfw5zlMa5n9HqxBUEF2840xB9xtblijKZDEYsli6QWtPmoylh+wqpTzeVYLLe0ENWSoDP/P3+hF6k28q/qz47Ad6S/AtUPUPJo7OvEBKMJHUJEOZKe24Jp2Wp/V4lOcJlzuIM15kwGYtdooNDZBia4kdgUMukXp8l/noH2qDrZ33mWFGcOgApfvUhJ5LOTxb46V3xVwIDAQAB",
 	"icons": {
 		"16": "icons/icon-16.png",
 		"32": "icons/icon-32.png",

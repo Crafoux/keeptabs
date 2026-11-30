@@ -36,5 +36,6 @@ page only when clicked.
 
 The same page hands its data to Keep Tabs, which restores the window: see
 [Restore a window](restore-window.md). If Keep Tabs is installed but the file
-was saved by another install of Keep Tabs (another extension ID, for example a
-development build), the page behaves as if Keep Tabs were not installed.
+was saved by an install of Keep Tabs with another extension ID (a build without
+the `key` of the manifest, or with another one), the page behaves as if
+Keep Tabs were not installed.
