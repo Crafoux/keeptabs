@@ -184,6 +184,7 @@ async function writeSessionFile(handle, context) {
 			lang: LANG,
 			summary: pluralMessage('sessionSummary', session.tabs.length, [date]),
 			notInstalled: message('sessionNotInstalled'),
+			storeLink: message('sessionStoreLink'),
 			restoring: message('sessionRestoring'),
 			pinned: message('sessionPinned'),
 		},

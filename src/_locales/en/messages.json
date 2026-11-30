@@ -164,6 +164,10 @@
 		"message": "To reopen these tabs automatically, in a window identical to the saved one, install the Keep Tabs extension and open this file again.",
 		"description": "Session file: message shown when Keep Tabs is not installed."
 	},
+	"sessionStoreLink": {
+		"message": "Install Keep Tabs from the Chrome Web Store",
+		"description": "Session file: link to the Keep Tabs page of the Chrome Web Store, shown after sessionNotInstalled."
+	},
 	"sessionRestoring": {
 		"message": "Restoring the window…",
 		"description": "Session file: shown while Keep Tabs restores the window, also after restoreAgainButton is clicked."

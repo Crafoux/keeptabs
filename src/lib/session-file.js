@@ -3,6 +3,9 @@ import { GROUP_COLORS } from './session.js';
 /** Page of Keep Tabs that receives the session, relative to the extension root. */
 export const RECEIVER_PATH = 'content/receiver.html';
 
+/** Page of an extension on the Chrome Web Store, followed by its ID. */
+export const STORE_PAGE = 'https://chromewebstore.google.com/detail/';
+
 // Chromium extension IDs are 32 letters from "a" to "p".
 const EXTENSION_ID = /^[a-p]{32}$/;
 // Other schemes cannot be opened from a local page by a click.
@@ -15,6 +18,7 @@ const LINKABLE_SCHEMES = ['http:', 'https:', 'file:'];
  * @property {string} lang language code of the texts ("en", "fr")
  * @property {string} summary e.g. "8 tabs, saved on 2 November 2026 at 14:35"
  * @property {string} notInstalled shown when Keep Tabs does not answer
+ * @property {string} storeLink link to Keep Tabs on the Chrome Web Store, after notInstalled
  * @property {string} restoring shown while Keep Tabs restores the window
  * @property {string} pinned label of pinned tabs
  */
@@ -40,6 +44,8 @@ export function renderSessionFile({ template, session, texts, extensionId }) {
 		name: escapeHtml(session.name),
 		summary: escapeHtml(texts.summary),
 		notInstalled: escapeHtml(texts.notInstalled),
+		storeUrl: escapeHtml(STORE_PAGE + extensionId),
+		storeLink: escapeHtml(texts.storeLink),
 		tabs: renderTabs(session, texts),
 		sessionJson: toScriptJson(session),
 		extensionIdJson: toScriptJson(extensionId),
