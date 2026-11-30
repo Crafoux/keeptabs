@@ -1,7 +1,7 @@
 /// <reference types="vite/client" />
 import { describe, expect, it } from 'vitest';
 import template from '../../src/templates/session-file.html?raw';
-import { escapeHtml, RECEIVER_PATH, renderSessionFile } from '../../src/lib/session-file.js';
+import { escapeHtml, RECEIVER_PATH, renderSessionFile, STORE_PAGE } from '../../src/lib/session-file.js';
 import { createSession } from '../../src/lib/session.js';
 
 const EXTENSION_ID = 'abcdefghijklmnopabcdefghijklmnop';
@@ -11,6 +11,7 @@ const TEXTS = {
 	lang: 'en',
 	summary: '3 tabs, saved on 2 November 2026 at 14:35',
 	notInstalled: 'Install Keep Tabs to restore this window automatically.',
+	storeLink: 'Install Keep Tabs from the Chrome Web Store',
 	restoring: 'Restoring the window…',
 	pinned: 'Pinned',
 };
@@ -100,10 +101,15 @@ describe('renderSessionFile', () => {
 
 	it('opens every link in a new tab, without access to the session file', () => {
 		const links = html.match(/<a [^>]*>/g);
-		expect(links).toHaveLength(2);
+		expect(links).toHaveLength(3);
 		for (const link of links ?? []) {
 			expect(link).toMatch(/ target="_blank" rel="noopener">$/);
 		}
+	});
+
+	// The install that saved the file is the one the file hands its data to.
+	it('links to the store page of the Keep Tabs install that saved the file', () => {
+		expect(html).toContain(`<a href="${STORE_PAGE}${EXTENSION_ID}" target="_blank" rel="noopener">${TEXTS.storeLink}</a>`);
 	});
 
 	it('points the hidden frame to the Keep Tabs install that saved the file', () => {

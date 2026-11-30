@@ -13,7 +13,10 @@ Code: `src/lib/session-file.js` and `src/templates/session-file.html`.
 - The **session name**, as title of the page and of its tab.
 - A **summary**: the number of tabs and the date and time of the save.
 - A **message** saying that installing Keep Tabs and opening the file again
-  reopens the tabs automatically, in a window identical to the saved one.
+  reopens the tabs automatically, in a window identical to the saved one,
+  followed by a link to the page of Keep Tabs on the Chrome Web Store. The link
+  uses the extension ID written in the file, so it leads to the very extension
+  the file hands its data to.
 - The **list of tabs**, in window order and numbered:
   - pinned tabs carry a "Pinned" badge;
   - adjacent tabs of one tab group are shown together, under the name of the
