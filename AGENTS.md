@@ -208,6 +208,11 @@ To load the extension during development:
    on or off. Unpacked extensions get it on by default, but store installs
    do not: test both, it is only needed to reopen tabs showing local files.
 
+The `key` in `manifest.json` gives the unpacked extension the same ID as the
+Chrome Web Store version, so session files saved by one restore with the other.
+The browser cannot have both at once: remove the store version before loading
+the unpacked one.
+
 ## 11. Rules for AI coding assistants
 
 - Read this file and the relevant `docs/` pages before changing anything.
