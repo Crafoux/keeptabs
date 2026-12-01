@@ -71,6 +71,7 @@ keeptabs/
 ├── CLAUDE.md           Points Claude Code to this file
 ├── README.md
 ├── PRIVACY.md          Privacy policy, linked from the store listing
+├── CHANGELOG.md        What changed in each version
 └── LICENSE             GNU GPL v3.0
 ```
 

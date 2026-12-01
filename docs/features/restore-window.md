@@ -1,6 +1,6 @@
 # Restore a window
 
-Available since: v0.1.0 (in development).
+Available since: v1.0.0.
 
 The user double-clicks a session file. It opens in the default browser, and
 Keep Tabs recreates the saved window. The file itself is never modified or

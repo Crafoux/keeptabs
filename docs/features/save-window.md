@@ -1,6 +1,6 @@
 # Save a window
 
-Available since: v0.1.0 (in development).
+Available since: v1.0.0.
 
 The user clicks the Keep Tabs icon in the toolbar of the window they want to
 save. The popup shows the number of tabs of that window and a form.

@@ -1,6 +1,6 @@
 # Welcome page
 
-Available since: v0.1.0 (in development).
+Available since: v1.0.0.
 
 Right after Keep Tabs is installed, it opens a welcome page in a new tab. It is
 not shown again on updates of Keep Tabs or of the browser.

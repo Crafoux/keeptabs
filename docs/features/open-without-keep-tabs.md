@@ -1,6 +1,6 @@
 # Open a session file without Keep Tabs
 
-Available since: v0.1.0 (in development).
+Available since: v1.0.0.
 
 A session file is a regular web page. Opened in a browser where Keep Tabs is
 not installed, or in any other browser, it shows what was saved, so the tabs
