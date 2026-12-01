@@ -100,8 +100,8 @@ BON À SAVOIR
 
 | Field | Size | File |
 |---|---|---|
-| Screenshots (1 to 5) | 1280×800 | To do. |
-| Small promo tile | 440×280 | To do. |
+| Screenshots (1 to 5) | 1280×800 | `screenshots/en/` for English, `screenshots/fr/` for French, uploaded in the order of their number. |
+| Small promo tile | 440×280 | `screenshots/promo-small.png`, in English only: the store does not localize it. |
 | Marquee promo tile | 1400×560 | Not planned (optional). |
 
 ## Privacy practices

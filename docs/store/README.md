@@ -41,3 +41,23 @@ thicker arrow.
 The PNG files are exported from the SVG files at their exact size, with a
 transparent background. After changing a source, export every size again and
 check the 16 px icon in the toolbar, on a light and a dark theme.
+
+## Screenshots
+
+`screenshots/en/` and `screenshots/fr/` hold the four store screenshots, in
+1280×800, with the same caption in each language:
+
+1. `1-save.png`: the save form, open on a window.
+2. `2-restore.png`: the same window, restored with its pinned tab and groups.
+3. `3-fallback.png`: a session file opened without Keep Tabs.
+4. `4-welcome.png`: the welcome page, with its privacy section.
+
+They show a demo window, "Trip to Lisbon" ("Voyage à Lisbonne"), whose pages
+are fake ones served on `localhost`, in a browser profile made for the
+screenshots: no real browsing, bookmark or other extension appears in them.
+Each capture is framed with its caption on a light blue background.
+
+`screenshots/promo-small.png` is the small promo tile (440×280).
+
+Take the screenshots again when the popup, the session file or the welcome
+page changes visibly.
