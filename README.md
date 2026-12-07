@@ -3,7 +3,8 @@
 Save all the tabs of a browser window to a file, close the window, and get
 everything back later with a double-click.
 
-> **Status:** 🚧 early development — not usable yet.
+**[Install Keep Tabs from the Chrome Web Store](https://chromewebstore.google.com/detail/keep-tabs/gkgggcojfcdmkbmljeopmeodiacapnfl)**
+— version 1.0.0, see the [changelog](CHANGELOG.md).
 
 Keep Tabs is a free and open-source extension for Chromium-based browsers
 (Google Chrome, Microsoft Edge, Brave…).
@@ -16,7 +17,7 @@ lose? Bookmarks are not made for that, and closing the window feels risky.
 Keep Tabs turns a window into a file you keep wherever you want — on your
 Desktop, in a project folder — and brings it back exactly as you left it.
 
-## Planned for v1
+## Features
 
 - **Save the current window** to a file. You choose its name and location
   (the Desktop by default).
